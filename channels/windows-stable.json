@@ -4,23 +4,23 @@
     "product": "sigmadesk",
     "os": "windows",
     "channel": "stable",
-    "seq": 47,
-    "version": "0.3.19",
-    "commit": "c77db0406fa78c8517b994707915f951930ed57a",
-    "manifest_path": "packages/windows/0.3.19/manifest.json",
-    "manifest_sha256": "7234371f3bd888ae2be7bddc56702d386f57e58c4ca67aa2c439e9cf7dafe819",
-    "manifest_size": 73732,
-    "package_sha256": "4fe55c79eb0cf0b8d9b15b87561d002740806cff9e6db078333ce14881fec43b",
-    "bootstrap_path": "bootstrap/windows/0.3.19/sigmadesk.exe",
-    "bootstrap_sha256": "976ef566b38f06d54675423253411c39bed4dd8b0268e5e4784ff692226e31e2",
-    "bootstrap_size": 23630336,
-    "created": 1795186694,
-    "expires": 1797778694
+    "seq": 48,
+    "version": "0.3.20",
+    "commit": "2bc4c3aba80937549e38ebb3049738c9cbdd8b14",
+    "manifest_path": "packages/windows/0.3.20/manifest.json",
+    "manifest_sha256": "d127afd4b762f409c2a33ade955bd73b0f484db510963ce730e7f6e54ee27fb3",
+    "manifest_size": 69771,
+    "package_sha256": "c597c76f9adbafcae447814c915572bd7cf718281e27394e8465ba9df53287f3",
+    "bootstrap_path": "bootstrap/windows/0.3.20/sigmadesk.exe",
+    "bootstrap_sha256": "460653087742ecb8ce16a9b0cb2b88da995f4866d7675799de4c3f6483b39eeb",
+    "bootstrap_size": 23683584,
+    "created": 1796030136,
+    "expires": 1798622136
   },
   "signatures": [
     {
       "keyid": "60c49fecf08f6d85",
-      "sig": "35b77fb7cf7c344131dd30c66237862ec670c0a0eda4288cda8e780e3bee50c5ee0ceab434e980fa475c307b76743ad7c7fdc1d8cdd64a85821bde42c2a61508"
+      "sig": "e77f2a3378491314655fd8df266ff9e38db5db749e1ad6ce9e4825772e5469909e9c34a40ca365b65c2aeb8a1b7e0a27040638fcee964d154b4ae06467b29d06"
     }
   ]
 }
