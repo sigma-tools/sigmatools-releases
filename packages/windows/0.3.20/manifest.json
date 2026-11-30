@@ -782,13 +782,13 @@
     {
       "path": "sigmadesk.exe",
       "size": 23683584,
-      "sha256": "460653087742ecb8ce16a9b0cb2b88da995f4866d7675799de4c3f6483b39eeb",
+      "sha256": "ae14f379b47cbcc433b49f6da784623af0c2dee627ce4e9d74292dcf11c8023b",
       "chunks": [
         {
-          "sha256": "6f1c6945daf3b0a192eaf011c32f572f59fa6b92843e947ac2fc8b9d954b1de2",
+          "sha256": "f2da05fde1e562cbad1af6601d5af7847087a63d86b9ea3ce7a8a3a446e46e7b",
           "size": 163567,
-          "gz_size": 64988,
-          "gz_sha256": "08b95e87f0acf3d34986a9b7ac2044c4d99d0e8f480472040943950534a8e6ac"
+          "gz_size": 64989,
+          "gz_sha256": "65a2bfa63d3aec03fdf7f467e2df05c7da66b939014a13ed2a690af3572dcd24"
         },
         {
           "sha256": "48add4424e3ec993f1d5dc07e3d4da46feeaa851b108569afc6b31e81570369c",
@@ -1157,10 +1157,10 @@
           "gz_sha256": "71ba6c0023f272896175877f11d8a48c097240a4685aa967b3719a6db64cee11"
         },
         {
-          "sha256": "be895d86935ac2d87b3053c9b9b45318bbe612160ead9b7f738351c9ff2c840a",
+          "sha256": "63d2e15f47e8050058de620d79e9295723c3fa8d4facd7d58c748a26c6706b3d",
           "size": 185544,
-          "gz_size": 52225,
-          "gz_sha256": "6ff2c126f422228589151f72924bfa9433edafc7a12112d00ed3623fd252bfc5"
+          "gz_size": 52224,
+          "gz_sha256": "e3b2ac9c00a550b7e0e730c0e0481b20ad78b3fb7c691b0317cca0d358286505"
         },
         {
           "sha256": "ae001d6e26af8e0000b2e356caab04c1c66ea24b7707e6c2244e668604641d13",
@@ -1726,5 +1726,5 @@
       ]
     }
   ],
-  "package_sha256": "c597c76f9adbafcae447814c915572bd7cf718281e27394e8465ba9df53287f3"
+  "package_sha256": "148406a96c21acc12e23dbf79b35fcc7364749b5d8df0cdd2e81881d0cffb26c"
 }
