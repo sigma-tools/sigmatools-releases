@@ -4,9 +4,9 @@
     "product": "sigmadesk",
     "os": "windows",
     "channel": "stable",
-    "seq": 66,
+    "seq": 67,
     "version": "0.3.31",
-    "commit": "45dee156a47ba099cfeb1cde40b5b2c4192fef17",
+    "commit": "0a96c26ba0aced9a792b6b96fe3e34374f5b1935",
     "manifest_path": "packages/windows/0.3.31/manifest.json",
     "manifest_sha256": "0fa90ba02d517395ffd7d8cd2fd40eeeeebe52d53701f457f3103271f932dfc5",
     "manifest_size": 97690,
@@ -14,13 +14,13 @@
     "bootstrap_path": "bootstrap/windows/0.3.31/sigmatools.exe",
     "bootstrap_sha256": "94de39116c067ecbbfd71b19c3caf4aae0f282c12cb1c07d2616ccf05b701798",
     "bootstrap_size": 25968640,
-    "created": 1796144336,
-    "expires": 1798736336
+    "created": 1796144338,
+    "expires": 1798736338
   },
   "signatures": [
     {
       "keyid": "60c49fecf08f6d85",
-      "sig": "20b4d1bf39d25bcd9d3a9e7b7891b1fb6dbba93d1936caafb0971f1e167b1a65dfb3122c16d17277f9aaf1acc38b0194ab502662a54b918375c723eccc9ecf05"
+      "sig": "eb78363464421ec8b39a7a60db093d7be46d7afdf1af1cb589b1e729dc98cd56ca7bae3fc354c3c277bfd4c9c400b2250840f876640046e075cdcd9a40b5e007"
     }
   ]
 }
