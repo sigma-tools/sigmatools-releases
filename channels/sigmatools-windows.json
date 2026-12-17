@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "50fc8fb088f3b024f4e9b87397edfe95b190713476fdcf9ddcbfc10437002f984dd11ea80195c43e0adf5aad93d3503a6a473682e1de9683c70ecb9af8a06507"
+        "sig": "355cb80780ef22880c99d83d4aaa9a3783f5e9ef6487d6e682e2393d11347f985471e8eb247919eaec2d34edf0ef91b2361cd2ef8956d7c8a38364bdde187106"
       }
     ],
     "signed": {
@@ -12,48 +12,48 @@
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.85/sigmatools.exe",
-        "bootstrap_sha256": "5403cf0ce22dd52efc8ed93bf211a2d59c230261f7934125bcdee48b12bc6d8c",
-        "bootstrap_size": 37671936,
+        "bootstrap_path": "bootstrap/windows/0.3.86/sigmatools.exe",
+        "bootstrap_sha256": "52c69d188dde19fc3861b79fa0a1f73919554c9f1dc8874bbe0d9fd9fef8ab20",
+        "bootstrap_size": 37741568,
         "channel": "pilot",
-        "commit": "4a29c6017cc10ba87322b2a5b75bff45112ed147",
-        "created": 1797471178,
-        "expires": 1800063178,
+        "commit": "1802b5a06bd16481810cdac35caf9c760f80c79d",
+        "created": 1797490557,
+        "expires": 1800082557,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.85/manifest.json",
-        "manifest_sha256": "5e2659ae75ed0eb490eac1a990a3c1ba8b32e06e3a5eec8826b5b2e8544e1fef",
-        "manifest_size": 131224,
+        "manifest_path": "packages/windows/0.3.86/manifest.json",
+        "manifest_sha256": "dcf2f0c0ada0995acd9efc37ce37377ffe65ce5c3fb24fff840e2e3b8598793a",
+        "manifest_size": 123906,
         "os": "windows",
-        "package_sha256": "aa4a545f2e36072878cbc6e9105272579755ab5292a746cae89354426bc861ad",
+        "package_sha256": "aa0c526a9277b490712555d727e07b9c9435109c752e2a15718159994d2b6929",
         "product": "sigmadesk",
-        "seq": 183,
-        "version": "0.3.85"
+        "seq": 185,
+        "version": "0.3.86"
       },
-      "stable_sha256": "e95ddf84ce473c91a098efe97d03d8dc8ff45bd958ae07b6bea221263a333cf3"
+      "stable_sha256": "c1c40005141d88886deccf2ca41c5b10cfc5c6f44528cb2d2f6ab05a892bba35"
     }
   },
   "signatures": [
     {
       "keyid": "60c49fecf08f6d85",
-      "sig": "3e1e92daab0ef4618ea5e0d460726f3122ceb017c2657990e963e35cc822e7b08cc5eb798af55da57c5a4482b428f5664f13e3572130756c2a13358e62bda10a"
+      "sig": "3b67f093865b36cb5307c163e4dba2f965e86025ce23c212aa5da057a95501606f23f4012ee4f85efe16dbf4e05d57c2ebc000758592854d38f8cf39a1333a0b"
     }
   ],
   "signed": {
-    "bootstrap_path": "bootstrap/windows/0.3.85/sigmatools.exe",
-    "bootstrap_sha256": "5403cf0ce22dd52efc8ed93bf211a2d59c230261f7934125bcdee48b12bc6d8c",
-    "bootstrap_size": 37671936,
+    "bootstrap_path": "bootstrap/windows/0.3.86/sigmatools.exe",
+    "bootstrap_sha256": "52c69d188dde19fc3861b79fa0a1f73919554c9f1dc8874bbe0d9fd9fef8ab20",
+    "bootstrap_size": 37741568,
     "channel": "stable",
-    "commit": "4a29c6017cc10ba87322b2a5b75bff45112ed147",
-    "created": 1797471178,
-    "expires": 1800063178,
+    "commit": "1802b5a06bd16481810cdac35caf9c760f80c79d",
+    "created": 1797490557,
+    "expires": 1800082557,
     "format": 2,
-    "manifest_path": "packages/windows/0.3.85/manifest.json",
-    "manifest_sha256": "5e2659ae75ed0eb490eac1a990a3c1ba8b32e06e3a5eec8826b5b2e8544e1fef",
-    "manifest_size": 131224,
+    "manifest_path": "packages/windows/0.3.86/manifest.json",
+    "manifest_sha256": "dcf2f0c0ada0995acd9efc37ce37377ffe65ce5c3fb24fff840e2e3b8598793a",
+    "manifest_size": 123906,
     "os": "windows",
-    "package_sha256": "aa4a545f2e36072878cbc6e9105272579755ab5292a746cae89354426bc861ad",
+    "package_sha256": "aa0c526a9277b490712555d727e07b9c9435109c752e2a15718159994d2b6929",
     "product": "sigmadesk",
-    "seq": 182,
-    "version": "0.3.85"
+    "seq": 184,
+    "version": "0.3.86"
   }
 }
