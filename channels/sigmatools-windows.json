@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "2627ed0713664776a7b0b35fe3bf9eec50f099d6f84d4b5232111fa3b321734b5c972ea14bc876bb54dfe7957ba1446cf2d8c092cdb7859db59b7e8865cd5a04"
+        "sig": "8d86103de9f4a4e8d6bbc9527f41c6d772edf213960ded662c3890accac7abb57c27bb65150bbe32b29824198152f48f46abd33db032a62a9f2ba9915a470507"
       }
     ],
     "signed": {
@@ -12,22 +12,22 @@
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.88/sigmatools.exe",
-        "bootstrap_sha256": "27b6d4118a069c626a8011540ba4ccc1522fd638fee92aa60081a5b532523835",
-        "bootstrap_size": 37764096,
+        "bootstrap_path": "bootstrap/windows/0.3.89/sigmatools.exe",
+        "bootstrap_sha256": "913fd59452a7b6bfbd9147f74abd840fa6265c760860bf597da695040717fe3a",
+        "bootstrap_size": 37836288,
         "channel": "pilot",
-        "commit": "3a2e9475efa271ef689b4b3ebb8d930e02733d03",
-        "created": 1797509280,
+        "commit": "15b59d3d4bc01c9076fcfcfbd7a95d0ecad250a3",
+        "created": 1797516085,
         "expires": 1800084223,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.88/manifest.json",
-        "manifest_sha256": "38c9a40a128f2ef6d3e26733b62ad0f410e6ac5fff4f7bd9a10f60f619b527bf",
-        "manifest_size": 128221,
+        "manifest_path": "packages/windows/0.3.89/manifest.json",
+        "manifest_sha256": "8e4ca3f721622c595ede265cf20525c20ac2b4c94c0332a45e364e6322360f7a",
+        "manifest_size": 127447,
         "os": "windows",
-        "package_sha256": "80a36623f4579a8f782c106006fe83b8bed1b9afd25ec43e5da6f9b9908463a3",
+        "package_sha256": "0ed97cdbd1d73da9bdecd17f146790d07f3058be42c9e9b0963f50c6027d7749",
         "product": "sigmadesk",
-        "seq": 192,
-        "version": "0.3.88"
+        "seq": 193,
+        "version": "0.3.89"
       },
       "stable_sha256": "32f0c702b2554f767f7ac2e0a9dd0b9a0781aecd3542780112bb2a36ab890c08"
     }
