@@ -3,31 +3,31 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "4e46c9fc7940edf1b8fb661530ceaa46295bd5bb5afce32db42bfaf6d880544b8bdd25c6ba4913d96ab521600e6d9f554492908d15c89d2909bab905e8343f05"
+        "sig": "2627ed0713664776a7b0b35fe3bf9eec50f099d6f84d4b5232111fa3b321734b5c972ea14bc876bb54dfe7957ba1446cf2d8c092cdb7859db59b7e8865cd5a04"
       }
     ],
     "signed": {
       "devices": [
-        "18431bf0e18ad0c7b06771d64d8deb59e06e9fe45b8486645fb2e092829de72c",
+        "29b983bd528aae089d1746f4935652cbe5cb4032135b539fa55ca76b1e0953ea",
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.87/sigmatools.exe",
-        "bootstrap_sha256": "172f654518f79eca87bc387a131e77af8a82844d555e9c997198bac7efdb7ca7",
-        "bootstrap_size": 37741568,
+        "bootstrap_path": "bootstrap/windows/0.3.88/sigmatools.exe",
+        "bootstrap_sha256": "27b6d4118a069c626a8011540ba4ccc1522fd638fee92aa60081a5b532523835",
+        "bootstrap_size": 37764096,
         "channel": "pilot",
-        "commit": "c800ba83ac157c4faea3a351d385faeea1a08407",
-        "created": 1797492223,
+        "commit": "3a2e9475efa271ef689b4b3ebb8d930e02733d03",
+        "created": 1797509280,
         "expires": 1800084223,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.87/manifest.json",
-        "manifest_sha256": "31bbd3af9bb762477b2438893b6b0f6ef7fd8a61ca11d642152c56b0602ee4d7",
-        "manifest_size": 131755,
+        "manifest_path": "packages/windows/0.3.88/manifest.json",
+        "manifest_sha256": "38c9a40a128f2ef6d3e26733b62ad0f410e6ac5fff4f7bd9a10f60f619b527bf",
+        "manifest_size": 128221,
         "os": "windows",
-        "package_sha256": "48c93a11315f96dc722f7e5694d629832d7bbfb2de14fb8cb364bcdafeba718c",
+        "package_sha256": "80a36623f4579a8f782c106006fe83b8bed1b9afd25ec43e5da6f9b9908463a3",
         "product": "sigmadesk",
-        "seq": 191,
-        "version": "0.3.87"
+        "seq": 192,
+        "version": "0.3.88"
       },
       "stable_sha256": "32f0c702b2554f767f7ac2e0a9dd0b9a0781aecd3542780112bb2a36ab890c08"
     }
