@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "a594f6dd794148d5c8c1ae71bc43c03ce98f2b8eb65cb34fec47b89ba9dcadcb290787aa54c51390399b0f56236ed4f6e446c54cf8fa5fe39fdb22f030382c0c"
+        "sig": "d97c9125de9936ce1587503411a231bd1829437786127cbdf8d314a9656ecad228558b6468d3ecdd64c6b480dbed4323576481500eaccc41491c8a68a3ff820f"
       }
     ],
     "signed": {
@@ -12,22 +12,22 @@
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.91/sigmatools.exe",
-        "bootstrap_sha256": "12a7959be3b8a03584a1e93ba483642dde9472b91e94e94d116531eb36d5f957",
-        "bootstrap_size": 38789120,
+        "bootstrap_path": "bootstrap/windows/0.3.92/sigmatools.exe",
+        "bootstrap_sha256": "eab9da383b06e267e9b600fbf095f42ecee51352be6916d7b91b873de173c0d8",
+        "bootstrap_size": 38782464,
         "channel": "pilot",
-        "commit": "b449f16fe4f68552041475c40c6df63be5684d7e",
-        "created": 1797549183,
+        "commit": "57252cef7ad2c36293fd60e74b983c352812aefb",
+        "created": 1797724113,
         "expires": 1800112473,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.91/manifest.json",
-        "manifest_sha256": "e87e9ef2e835dfa576296c8409f5571e3ee9c483f00e993e3ece34b3ab5ff09d",
-        "manifest_size": 129489,
+        "manifest_path": "packages/windows/0.3.92/manifest.json",
+        "manifest_sha256": "0ca4b48634f0852a272a532d2b37d870a0010b1b7e68f7725d983ef05739e082",
+        "manifest_size": 129479,
         "os": "windows",
-        "package_sha256": "0f16df280704c1c15267d1beb4368ad4473119035b8603e1854c2d9d3c4a6531",
+        "package_sha256": "60e8398608e5ededfa8b6c701811be8b8d48b2088c108199c23d793dac37c2f4",
         "product": "sigmadesk",
-        "seq": 198,
-        "version": "0.3.91"
+        "seq": 200,
+        "version": "0.3.92"
       },
       "stable_sha256": "ab70af51803bcf58cddd533f7cb50c83b25668921ee0272ee53ec6450c53b7e6"
     }
