@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "45351833fab42d8b75a5325b94b51f38719a030790eba44d8641b7b8e304dea3223140351cc323ab635fe951cf6bf48c0854fb98dca3abc03bcb2ba1dcbc9906"
+        "sig": "43e8fb96759bdaadb22c97d9b2f9161cb130dab99c7b8179a3325e5352b34fc28fd182a6449340c07c081a43160f57c2667752caf942550ce3a9fb37b6e97709"
       }
     ],
     "signed": {
@@ -12,22 +12,22 @@
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.102/sigmatools.exe",
-        "bootstrap_sha256": "55f1f3feffdea90c18ce8b2693457360a5f091d5b5e7fbede060dc90cf9079e0",
-        "bootstrap_size": 38908928,
+        "bootstrap_path": "bootstrap/windows/0.3.103/sigmatools.exe",
+        "bootstrap_sha256": "1f571a38982fd605b8cfd28266b18078c579432b9cae8bf548784d96b2359106",
+        "bootstrap_size": 38907392,
         "channel": "pilot",
-        "commit": "5fbcccd4361a45fe8b10849c6273dd74d7e6a717",
-        "created": 1797825629,
+        "commit": "554e2b9b4943d9518f9838435e6b2baeaf1a11d0",
+        "created": 1797837299,
         "expires": 1800417629,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.102/manifest.json",
-        "manifest_sha256": "1809d7bb0432343c612e59f3b0b38e4344ae93f0c4b1bec91536710e15bf4088",
-        "manifest_size": 135306,
+        "manifest_path": "packages/windows/0.3.103/manifest.json",
+        "manifest_sha256": "e2941b79c74525510432a5080acced21754bd1afc638eeada8ade3ac99190b4e",
+        "manifest_size": 133782,
         "os": "windows",
-        "package_sha256": "d7a0d16ec69758353f39e243f271cc8a38b256757454f5c32a60e76b99b47075",
+        "package_sha256": "e1d7e0fc91ef78e01f986758c578e06d6dafaccaf3d43603cd703dd482e2af2a",
         "product": "sigmadesk",
-        "seq": 213,
-        "version": "0.3.102"
+        "seq": 214,
+        "version": "0.3.103"
       },
       "stable_sha256": "11b35f4972185fee20fc9fa35cfecc2c40a8bfc90125dc809c678bc8b9d72c4e"
     }
