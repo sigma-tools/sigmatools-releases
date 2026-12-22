@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "3428d5688da071093ef98c30ac5e722632c1cc88de65eff0f011a0c51f8eadc3e8ec66abe50f9823a11a339ddafdbcb5926dc923eafd4561eccf03b98a776808"
+        "sig": "d2097db9ebaf609f8fed087d62aa1f90d1b7af0b783ee6da61096bd7364dc327d02a90eec01d66e66ead2821b40c3ed77928c1538d32a765d305d127fceb660e"
       }
     ],
     "signed": {
@@ -12,22 +12,22 @@
         "d5518e82d3f126fff31a7575fe0342a7a20ed21df95cc1218d70f0d2d47c8944"
       ],
       "release": {
-        "bootstrap_path": "bootstrap/windows/0.3.107/sigmatools.exe",
-        "bootstrap_sha256": "00b287223d844ea39b922be7dc8681301c21ceac3f92e0d97de17243c08bbd4f",
-        "bootstrap_size": 39316480,
+        "bootstrap_path": "bootstrap/windows/0.3.108/sigmatools.exe",
+        "bootstrap_sha256": "d0e309a94f673670b31f2e9cd5fde27a31dcb1c457db537a1868687b1777b173",
+        "bootstrap_size": 39345664,
         "channel": "pilot",
-        "commit": "5b57e9213ccb3ff29b7f9fe760d0b697c121b735",
-        "created": 1797932571,
+        "commit": "5e156fb91b57834fb7ffac892aca1d46de7b9c0e",
+        "created": 1797976724,
         "expires": 1800524571,
         "format": 2,
-        "manifest_path": "packages/windows/0.3.107/manifest.json",
-        "manifest_sha256": "f6bb69a3f28fe2058b39c4400fcfdd314f96ed30a8f5117349d9cd1c372aa228",
-        "manifest_size": 131512,
+        "manifest_path": "packages/windows/0.3.108/manifest.json",
+        "manifest_sha256": "220c50cbcc450843120667430f51272d30195455ee31af3a68ae5ce2adea2437",
+        "manifest_size": 143880,
         "os": "windows",
-        "package_sha256": "e9025bb1650c62b14296196633ea27fd220338cab936fb830a22e2d65f3fa13e",
+        "package_sha256": "f53489ffbb3d1ec011b131a425e89aa8f6fe0aa912b9aafc01fb964f1a9427f5",
         "product": "sigmadesk",
-        "seq": 225,
-        "version": "0.3.107"
+        "seq": 226,
+        "version": "0.3.108"
       },
       "stable_sha256": "7c023919aa2fd43ca9ed7edc2f536ce9100c900251630ba1bf2f3c8bf924fd43"
     }
