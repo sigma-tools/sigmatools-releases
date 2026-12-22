@@ -1863,13 +1863,13 @@
     {
       "path": "sigmanode.exe",
       "size": 4410368,
-      "sha256": "a55df10c97f895471b8d0a91c2680ba725658f699de332bb3ef8cbc5deaa678b",
+      "sha256": "5974623710a428a9e27012eef5f9a90b8a08a775c639f2885c53235cfd4d159e",
       "chunks": [
         {
-          "sha256": "52d46f7ff0bc57fd13543ac67ef7425a4663de0df00a540c484493d1678caceb",
+          "sha256": "4684d5dcb0596219378597a3d89bc3b68dc37474268c6e70d605610aa5a25213",
           "size": 204544,
-          "gz_size": 84489,
-          "gz_sha256": "3c6f3b1a651b6d119c77bda5867aa45b8ab0d713f9b7c9d6191d7538a6cdb698"
+          "gz_size": 84488,
+          "gz_sha256": "319fbea1bc1f34e532905a71833c17efca3fe685b6cbaefb852140855abe2820"
         },
         {
           "sha256": "b889db6b15e10a7ab747bb23518484414d35db74965b53d24f065f783c6cb99c",
@@ -1938,10 +1938,10 @@
           "gz_sha256": "11c73877053b1b10ede4978e2ef2cc19351d48e6c4712096804fadbe15955612"
         },
         {
-          "sha256": "79b5902174687e1458c6b39f40d9f87804273b76f8a994f0c7929b79f74917de",
+          "sha256": "2a9c74f4c0f42dfb668e399509975c5f70fcf9b81b8fc9908d4bd82dc8710a76",
           "size": 460307,
-          "gz_size": 284256,
-          "gz_sha256": "18a041ce7fce20efbe7e27fed9008cc86eaacdc77d0898d5cdee0bc2d074a5d3"
+          "gz_size": 284254,
+          "gz_sha256": "f7f3c5eeb26bc00bd2e7797dec5d1b5e3b62305befd9b90a57cb9ed9dffa3502"
         },
         {
           "sha256": "ecdb184bb49a6723867372d464bc787677ca92b31717a2ed722d5d40da7d90e3",
@@ -1954,13 +1954,13 @@
     {
       "path": "sigmatools.exe",
       "size": 39316480,
-      "sha256": "99c8d888cc912965b5d30e2831fd864eb82c42d352177a3704c06b92e8307108",
+      "sha256": "00b287223d844ea39b922be7dc8681301c21ceac3f92e0d97de17243c08bbd4f",
       "chunks": [
         {
-          "sha256": "17acf1aec5c8fdc6afbef58f2c33b2ca9b911864d6c53fc49c2ab438d0194a15",
+          "sha256": "170f549ce77c6d7de4470c30a09da076b7c3a45a9470917ddc220f69e4f6d34a",
           "size": 750925,
           "gz_size": 279884,
-          "gz_sha256": "e09ffd27fbd46ba89ab6b60d3e66fb227350fe8abb203da5347e8e396d008ecc"
+          "gz_sha256": "3129c86984941ef099c321287d4cff758e8cd8173f017e3cce031db60c21dbec"
         },
         {
           "sha256": "8469ccc0d646b298fd5149fd4cee4a966fdeee656089ff4b0af0e4b14c032a28",
@@ -2539,10 +2539,10 @@
           "gz_sha256": "1c99b99cbc2d432cfdc4efc0665dbc527f6fb0b0143bcdf39f47bc0a596b6640"
         },
         {
-          "sha256": "4eba701f0a94d2a6e29b26057d14458c99dad93c5aea5e5cb8c098bd1c97b89e",
+          "sha256": "fdfa975c941897a67e89679d5da9fd167dfe20cf75cdd8535c71e7eed0ecea1b",
           "size": 333151,
-          "gz_size": 121933,
-          "gz_sha256": "27d0a3a592ba81597d3bae7bf182fec395f034c70f913ef25975020d5acb1641"
+          "gz_size": 121934,
+          "gz_sha256": "a553a4ef62f69f96a99c48d4285676e17f3f9e21778f27cda8e8ccbac0c941ef"
         },
         {
           "sha256": "6b45ee4c38687741845b02657b80cf48b1ac8ce7afccf7e67253ca80ccf052ec",
@@ -2645,13 +2645,13 @@
     {
       "path": "sigmatools_core.dll",
       "size": 30411264,
-      "sha256": "fa1e97a231464a7da8bac01acfacda273d45cc27ff3cc422af020a622ac6612f",
+      "sha256": "50df06f647737dc3e025691dd7529e6930b75f39de8ed0fe3700ae0f991d4a12",
       "chunks": [
         {
-          "sha256": "9f146b5a62bff9f6d5583762975db06b1635991bff50776b3e6023148910ce22",
+          "sha256": "a0c3b65e125a0e6cb36b44acf74bfab885e22f9f94f8ba2595ba85d6e140f41b",
           "size": 201851,
           "gz_size": 73451,
-          "gz_sha256": "9b280084143bd559adab43f942f3fe59fc32c6e6eb2ccfcf4ecae21fcc4a14de"
+          "gz_sha256": "c8e8f4ad8e93aab2e73abb5a2813444f66613485d499905b11eae07433f443dc"
         },
         {
           "sha256": "0eb95fdef1e1c46b503ef4192101c6dc264c34575118ee3a0b3efaace87caa1d",
@@ -3098,10 +3098,10 @@
           "gz_sha256": "cb6e48af0b7405783bf0856f88459ba185a1a353015194fe612c0c6273e97be4"
         },
         {
-          "sha256": "fbde145fef897b1eebaff9a56034c09461f408acf7e2334f4babc18590cab6e9",
+          "sha256": "0d8ace86b799592eb78d8229c497c55be811a0f8194743d49307df014709ef4f",
           "size": 258921,
-          "gz_size": 111594,
-          "gz_sha256": "6a0df1dbe85a77b3e239297602678320fa93c7ec9b9de9ec7587e0b03c242edf"
+          "gz_size": 111593,
+          "gz_sha256": "e91af8928f984f7516af7d49442aa475e4020519076769eb05f4655192e7c8b0"
         },
         {
           "sha256": "d3097a055720139be7f3fbe98314352f87f392c9f859bf25d3fbd8b5776525e0",
@@ -3192,13 +3192,13 @@
     {
       "path": "sigmatools_ui.exe",
       "size": 81408,
-      "sha256": "e5a48e02893beb51d1b97ebada9fa20a1a9e0577d5b62d24e494d50c73887e3c",
+      "sha256": "de1211154ff665a5f311e830d8572b49f80fafed53aedc870d92ab66976a717d",
       "chunks": [
         {
-          "sha256": "e5a48e02893beb51d1b97ebada9fa20a1a9e0577d5b62d24e494d50c73887e3c",
+          "sha256": "de1211154ff665a5f311e830d8572b49f80fafed53aedc870d92ab66976a717d",
           "size": 81408,
           "gz_size": 46343,
-          "gz_sha256": "85404de20a6aeded3c1cd0445a90b1a36cf3bdcbbdcab0bf893ce555afe69eec"
+          "gz_sha256": "193f3154da051b84a73145c9cd7dd2158b3a1cac43395fe29806d1d7f5f316ab"
         }
       ]
     },
@@ -3299,5 +3299,5 @@
       ]
     }
   ],
-  "package_sha256": "2d811770a962927c840b3ac014f8bd2ab50a4841a5588db4d209264fb8aab2de"
+  "package_sha256": "e9025bb1650c62b14296196633ea27fd220338cab936fb830a22e2d65f3fa13e"
 }
