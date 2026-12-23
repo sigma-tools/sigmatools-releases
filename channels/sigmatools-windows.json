@@ -3,7 +3,7 @@
     "signatures": [
       {
         "keyid": "60c49fecf08f6d85",
-        "sig": "74b6218aa252c9d5e9109e13cba750d24ea6c6052dad751714b29b9cbba9b5d26a479e1378ef15e816a703c0929ea78775d3b6b7fc21556e287deebb3a424503"
+        "sig": "baf84032d4c4287ea926f0517efde1496cc501c800a8aa36b17bdc4f5fc6861da0828f6245ff4531ace08540a96a67b5d04847dc3708c5d5752a5bf8d6b6d904"
       }
     ],
     "signed": {
@@ -16,9 +16,9 @@
         "bootstrap_sha256": "9c10d71d13bbd96a000f3cca25593b18593c071c8bfa4636cbaa94870bea1b6b",
         "bootstrap_size": 39533056,
         "channel": "pilot",
-        "commit": "4658d4f39a78a5fdb45604ccd071f5606b26fb9a",
-        "created": 1798042114,
-        "expires": 1800634114,
+        "commit": "b30a3dd9a8ef1c7b832713708ad388c17046ff97",
+        "created": 1798042116,
+        "expires": 1800634116,
         "format": 2,
         "manifest_path": "packages/windows/0.3.110/manifest.json",
         "manifest_sha256": "92fe2aaf421abbdefb74bafc5daf72e5d6049b43dd7b5361bb945821072f789e",
@@ -26,16 +26,16 @@
         "os": "windows",
         "package_sha256": "c98c166728f25a75518c2cd0b621e353958a6ffc10bdef5f8b280361f6114afe",
         "product": "sigmadesk",
-        "seq": 236,
+        "seq": 238,
         "version": "0.3.110"
       },
-      "stable_sha256": "dfb2481b41c95435cec6ae9d871a74f59af0741c6d49195789620e8a40f11ef0"
+      "stable_sha256": "142afc9d1e83df9a54978190382f9586d35e52bb5e682aaa5363365a8881c994"
     }
   },
   "signatures": [
     {
       "keyid": "60c49fecf08f6d85",
-      "sig": "64fcd09e01783f614b70c1cb07d088bee25aa7d995ec4e1107b06ac7dda49c31c115877ba109b7d2e7a95a153efa492d999d85d07df80acceadedef9063d7307"
+      "sig": "0ed3c5cd27762ac0a3df0c0b1c2d083f21a7d883ac144176b0a0777939aaed8d902e5cc8567cb7c29e8950f76b1b768491b16c9664489eb8b6af6e2f92ec8902"
     }
   ],
   "signed": {
@@ -43,9 +43,9 @@
     "bootstrap_sha256": "9c10d71d13bbd96a000f3cca25593b18593c071c8bfa4636cbaa94870bea1b6b",
     "bootstrap_size": 39533056,
     "channel": "stable",
-    "commit": "4658d4f39a78a5fdb45604ccd071f5606b26fb9a",
-    "created": 1798042114,
-    "expires": 1800634114,
+    "commit": "b30a3dd9a8ef1c7b832713708ad388c17046ff97",
+    "created": 1798042116,
+    "expires": 1800634116,
     "format": 2,
     "manifest_path": "packages/windows/0.3.110/manifest.json",
     "manifest_sha256": "92fe2aaf421abbdefb74bafc5daf72e5d6049b43dd7b5361bb945821072f789e",
@@ -53,7 +53,7 @@
     "os": "windows",
     "package_sha256": "c98c166728f25a75518c2cd0b621e353958a6ffc10bdef5f8b280361f6114afe",
     "product": "sigmadesk",
-    "seq": 235,
+    "seq": 237,
     "version": "0.3.110"
   }
 }
