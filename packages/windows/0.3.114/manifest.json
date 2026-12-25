@@ -3658,13 +3658,13 @@
     {
       "path": "sigmatools_ui.exe",
       "size": 81920,
-      "sha256": "1dbcd418a395cf625022bf81b096cae687f2eb070336a28d9fd7eeac7b106baf",
+      "sha256": "629d754ebd115d58c453e0a00410281810c703685f77b03cab1ff1fc9067497c",
       "chunks": [
         {
-          "sha256": "1dbcd418a395cf625022bf81b096cae687f2eb070336a28d9fd7eeac7b106baf",
+          "sha256": "629d754ebd115d58c453e0a00410281810c703685f77b03cab1ff1fc9067497c",
           "size": 81920,
           "gz_size": 46467,
-          "gz_sha256": "f1ad2f99646ba85216e011fbb6e5b5c47d05cb054c631710c0aac446ec60e127"
+          "gz_sha256": "9765c6ddfeba4f455b589b5593277cde6cbfbb92c9274549c13381017d3a1d74"
         }
       ]
     },
@@ -3765,5 +3765,5 @@
       ]
     }
   ],
-  "package_sha256": "72135ff7002cd9dd713d0c2f5e788323879ebd466583095a2859b55c0fd3d2db"
+  "package_sha256": "264126768b462742e0ab0a32eae64e55fe701e533ce12acef519a81de21afc54"
 }
